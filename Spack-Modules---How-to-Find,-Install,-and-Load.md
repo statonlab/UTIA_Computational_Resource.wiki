@@ -28,7 +28,7 @@ spack find <package>
 
 This will list all instances of that package currently installed on our system. Be sure to keep note if there is more than one version of your package - you will need to load a specific version if there is.
 
-# 3. Installing new modules.
+# 3. Installing new modules
 
 If a Spack module is available through Spack but not on our systems, run the following command to install it:
 
@@ -36,7 +36,7 @@ If a Spack module is available through Spack but not on our systems, run the fol
 spack install <program>
 ```
 
-If you run into any issues installing a package - `busco`, for instance, has given us errors in the past - please let us know so that we may either get it working with Spack or installed by some other means.
+If your program requires missing dependencies, they will be installed alongside your main package. If you run into any issues installing a package - `busco`, for instance, has given us errors in the past - please let us know so that we may either get it working with Spack or installed by some other means.
 
 # 4. Loading a module
 
