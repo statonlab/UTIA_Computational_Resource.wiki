@@ -14,6 +14,8 @@ A brief overview of this system can be found in our orientation slides; this wik
 
 [Data Storage, Space Management, and Transferring Data](Data-Storage,-Space-Management,-and-Transferring-Data)
 
+[Naming Files and Directories](Naming-Files-and-Directories)
+
 ## 3. Package Information
 
 [Installed Program Notes](Installed-Program-Notes)
