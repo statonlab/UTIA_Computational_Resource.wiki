@@ -18,4 +18,6 @@ A brief overview of this system can be found in our orientation slides; this wik
 
 [Installed Program Notes](Installed-Program-Notes)
 
+[Installing New Packages](Intalling-New-Packages)
+
 [Spack Modules - How to Find, Install, and Load](Spack-Modules---How-to-Find,-Install,-and-Load)
