@@ -1,1 +1,21 @@
 Welcome to the UTIA Computational Resource wiki! This will serve as an introduction to our two servers - Centaur and Sphinx - and contain guides and documentation on how to install and run programs.
+
+A brief overview of this system can be found in our orientation slides; this wiki will go into greater depth on these topics.
+
+# Table of Contents:
+
+## 1. Getting Started
+
+[Getting Logged In](Getting-Logged-In)
+
+## 2. Best Practices
+
+[Calendar - Booking Time for Processes and Server-Usage](Calendar---Booking-Time-for-Processes-and-Server-Usage)
+
+[Data Storage, Space Management, and Transferring Data](Data-Storage,-Space-Management,-and-Transferring-Data)
+
+## 3. Package Information
+
+[Installed Program Notes](Installed-Program-Notes)
+
+[Spack Modules - How to Find, Install, and Load](Spack-Modules---How-to-Find,-Install,-and-Load)
