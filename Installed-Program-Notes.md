@@ -12,7 +12,7 @@ Pre-compiled build of the most recent version of Diamond was installed from the 
 
 # FastQC/Multiqc
 
-Since these two systems share `spack` with Flora, I recommend using `spack load fastqc`. Multiqc was installed through `pip`.
+Load FastQC with Spack by using `spack load fastqc`. Multiqc was installed through `pip`.
 
 # Skewer
 
