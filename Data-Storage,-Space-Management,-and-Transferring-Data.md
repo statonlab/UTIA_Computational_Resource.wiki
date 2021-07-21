@@ -122,3 +122,13 @@ If you plan on transferring files to UTK's ISAAC enclaves, the above options wil
 ## Rclone
 
 UTK offers a Google Drive with unlimited data storage to all users. This is a boon for long-term storage of projects with a large amount of data. The `rclone` command allows you to take advantage of this research in storing data from these servers. Follow the documentation [here](Rclone-Google-Drive-Remote-Setup) to connect your UTK Google Drive to the servers.
+
+# Checksums
+
+Issues can occur whenever you transfer files between locations, and a perfectly fine file on Centaur may end up corrupted at its destination. If you are working with a particularly large file, or want to be safe, you can use a checksum to confirm that your copied file is identical to your original file. This can be produced by running the `md5sum` command on your file of interest:
+
+```
+md5sum example.fasta
+```
+
+If you get the same results in both the original file and its copy, then your file was properly copied to its destination.
