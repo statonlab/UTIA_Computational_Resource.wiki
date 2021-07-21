@@ -14,7 +14,7 @@ A brief overview of this system can be found in our [orientation slides](https:/
 
 * [Data Storage, Space Management, and Transferring Data](Data-Storage,-Space-Management,-and-Transferring-Data)
 
-** [Rclone Google Drive Remote Setup]
+  * [Rclone Google Drive Remote Setup](Rclone-Google-Drive-Remote-Setup)
 
 * [Naming Files and Directories](Naming-Files-and-Directories)
 
