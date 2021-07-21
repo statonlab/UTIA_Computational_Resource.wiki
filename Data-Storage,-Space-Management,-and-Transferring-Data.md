@@ -119,6 +119,6 @@ rsync -avzh --remove-source-files -e ssh <username>@sphinx.ag.utk.edu:/sphinx_lo
 
 If you plan on transferring files to UTK's ISAAC enclaves, the above options will work with the 4 `datamover` servers described on [this page.](https://oit.utk.edu/hpsc/isaac-open/data-transfer/) Alternatively, you can also use the Globus web interface to transfer files from your servers/computer to ISAAC.
 
-## RClone
+## Rclone
 
-UTK offers a Google Drive with unlimited data storage to all users. This is a boon for long-term storage of projects with a large amount of data. The `rclone` command allows you to take advantage of this research in storing data from these servers. Follow the documentation [here](https://rclone.org/drive/) to connect your UTK Google Drive to the servers.
+UTK offers a Google Drive with unlimited data storage to all users. This is a boon for long-term storage of projects with a large amount of data. The `rclone` command allows you to take advantage of this research in storing data from these servers. Follow the documentation [here](Rclone-Google-Drive-Remote-Setup) to connect your UTK Google Drive to the servers.
