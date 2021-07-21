@@ -8,6 +8,8 @@ A brief overview of this system can be found in our [orientation slides](https:/
 
 * [Getting Logged In](Getting-Logged-In)
 
+* [UTIA Computational Resource Servers](UTIA-Computational-Resource-Servers)
+
 ## 2. Best Practices
 
 * [Calendar - Booking Time for Processes and Server-Usage](Calendar---Booking-Time-for-Processes-and-Server-Usage)
