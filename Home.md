@@ -2,6 +2,8 @@ Welcome to the UTIA Computational Resource wiki! This will serve as an introduct
 
 A brief overview of this system can be found in our [orientation slides](https://docs.google.com/presentation/d/1exKbbO2W8mYisBG-3DMbvAZWMk2_ULXD9Org6KGMAsA/edit?usp=sharing); this wiki will go into greater depth on these topics.
 
+Check [this page](UTIA-Computational-Resource-Approval-List) to make sure you have been approved to use our servers.
+
 # Table of Contents:
 
 ## 1. Getting Started
@@ -24,6 +26,6 @@ A brief overview of this system can be found in our [orientation slides](https:/
 
 * [Installed Program Notes](Installed-Program-Notes)
 
-* [Installing New Packages](Intalling-New-Packages)
+* [Installing New Packages](Installing-New-Packages)
 
 * [Spack Modules - How to Find, Install, and Load](Spack-Modules---How-to-Find,-Install,-and-Load)
