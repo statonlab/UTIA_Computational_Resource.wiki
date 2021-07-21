@@ -1,4 +1,4 @@
-Centaur has a total of 200 Tb of RAM, while Sphinx has 70 Tb. Don't let these numbers fool you, the data we work with will add up and take up most of this storage space. In this section, we will discuss how to track how much storage you are using at any given point, what options we have to minimize storage usage, and how to transfer data to other locations.
+Centaur has a total of 200 Tb of storage, while Sphinx has 70 Tb. Don't let these numbers fool you, the data we work with will add up and take up most of this storage space. In this section, we will discuss how to track how much storage you are using at any given point, what options we have to minimize storage usage, and how to transfer data to other locations.
 
 # Tracking Data Usage
 
