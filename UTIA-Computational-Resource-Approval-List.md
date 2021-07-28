@@ -29,30 +29,30 @@ Matthew Huff:
 
 Troy Rowan:
 * PI: n/a
-* Orientation Completed?: Y
-* Date of Orientation: 07/22/21
-* Accessed UTIACR Servers?: Y
+* Orientation Completed?: N
+* Date of Orientation: n/a
+* Accessed UTIACR Servers?: N
 
 Marcin Nowicki:
 * PI: n/a
-* Orientation Completed?: Y
-* Date of Orientation: 07/22/21
-* Accessed UTIACR Servers?: Y
+* Orientation Completed?: N
+* Date of Orientation: n/a
+* Accessed UTIACR Servers?: N
 
 Tara Rickman:
 * PI: Dr. Meg Staton
-* Orientation Completed?: Y
-* Date of Orientation: 07/22/21
-* Accessed UTIACR Servers?: Y
+* Orientation Completed?: N
+* Date of Orientation: n/a
+* Accessed UTIACR Servers?: N
 
 Beant Kapoor:
 * PI: Dr. Meg Staton
-* Orientation Completed?: Y
-* Date of Orientation: 07/22/21
-* Accessed UTIACR Servers?: Y
+* Orientation Completed?: N
+* Date of Orientation: n/a
+* Accessed UTIACR Servers?: N
 
 Robert de Moya:
 * PI: Dr. Meg Staton
-* Orientation Completed?: Y
-* Date of Orientation: 07/22/21
-* Accessed UTIACR Servers?: Y
+* Orientation Completed?: N
+* Date of Orientation: n/a
+* Accessed UTIACR Servers?: N
