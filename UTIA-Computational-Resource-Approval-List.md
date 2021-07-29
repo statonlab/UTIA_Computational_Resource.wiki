@@ -53,6 +53,6 @@ Beant Kapoor:
 
 Robert de Moya:
 * PI: Dr. Meg Staton
-* Orientation Completed?: N
-* Date of Orientation: n/a
-* Accessed UTIACR Servers?: N
+* Orientation Completed?: Y
+* Date of Orientation: 07/29/21
+* Accessed UTIACR Servers?: Y
