@@ -24,8 +24,10 @@ Check [this page](UTIA-Computational-Resource-Approval-List) to make sure you ha
 
 ## 3. Package Information
 
-* [Installed Program Notes](Installed-Program-Notes)
-
 * [Installing New Packages](Installing-New-Packages)
 
-* [Spack Modules - How to Find, Install, and Load](Spack-Modules---How-to-Find,-Install,-and-Load)
+  * [Installing Conda, Setting Up Environments, and Installing Packages](Installing-Conda,-Setting-Up-Environments,-and-Installing-Packages)
+
+  * [Spack Modules - How to Find, Install, and Load](Spack-Modules---How-to-Find,-Install,-and-Load)
+
+* [Installed Program Notes](Installed-Program-Notes)
