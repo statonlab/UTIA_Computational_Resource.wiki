@@ -10,10 +10,11 @@ In particular, when running an analysis, it is helpful to either include the dat
 
 Using spaces in filenames makes things difficult in these environments, so we strongly discourage users from using them. Instead, we prefer to use a `_` to make a file's name more legible.
 
-`get primary sequences.py` - Do not do this.
-`getprimarysequences.py` - Acceptable, but difficult to read.
-`get_primary_sequences.py` - Preferred naming scheme.
+* `get primary sequences.py` - Do not do this.
+* `getprimarysequences.py` - Acceptable, but difficult to read.
+* `get_primary_sequences.py` - Preferred naming scheme.
+* `getPrimarySequences.py` - Also acceptable.
 
 # File Extensions
 
-Always include a file extension when creating a file, especially if it contains data that will be used downstream in your analysis. File extensions tell you what to expect from a file, and this is essential for data reproducibility. If you have any questions about which extension to use, or if you find an extension you don't know, feel free talk to us about it.
+Always include a file extension when creating a file, especially if it contains data that will be used downstream in your analysis or contains commands that will be run to reproduce your data. File extensions tell you what to expect from a file, and this is essential for data reproducibility. If you have any questions about which extension to use, or if you find an extension you don't know, feel free talk to us about it.
