@@ -35,21 +35,21 @@ Troy Rowan:
 
 Marcin Nowicki:
 * PI: n/a
-* Orientation Completed?: N
-* Date of Orientation: n/a
-* Accessed UTIACR Servers?: N
+* Orientation Completed?: Y
+* Date of Orientation: 08/02/21
+* Accessed UTIACR Servers?: Y
 
 Tara Rickman:
 * PI: Dr. Meg Staton
-* Orientation Completed?: N
-* Date of Orientation: n/a
-* Accessed UTIACR Servers?: N
+* Orientation Completed?: Y
+* Date of Orientation: 08/02/21
+* Accessed UTIACR Servers?: Y
 
 Beant Kapoor:
 * PI: Dr. Meg Staton
-* Orientation Completed?: N
-* Date of Orientation: n/a
-* Accessed UTIACR Servers?: N
+* Orientation Completed?: Y
+* Date of Orientation: 08/02/21
+* Accessed UTIACR Servers?: Y
 
 Robert de Moya:
 * PI: Dr. Meg Staton
