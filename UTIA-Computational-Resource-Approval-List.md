@@ -29,9 +29,9 @@ Matthew Huff:
 
 Troy Rowan:
 * PI: n/a
-* Orientation Completed?: N
-* Date of Orientation: n/a
-* Accessed UTIACR Servers?: N
+* Orientation Completed?: Y
+* Date of Orientation: 08/06/21
+* Accessed UTIACR Servers?: Y
 
 Marcin Nowicki:
 * PI: n/a
