@@ -4,7 +4,7 @@ Welcome to the UTIA Computational Resource wiki! This is user and system adminis
 
 New to this equipment or wondering what this is all about? Start with the [[FAQs]].
 
-We offer computational genomics consulting as well as access to equipment. [Learn more here].
+We offer computational genomics consulting as well as access to equipment. [Learn more about consulting here](https://epp.tennessee.edu/resources/computational-consulting).
 
 A brief overview of this system can be found in our [orientation slides](https://docs.google.com/presentation/d/1exKbbO2W8mYisBG-3DMbvAZWMk2_ULXD9Org6KGMAsA/edit?usp=sharing); this wiki will go into greater depth on these topics.
 
