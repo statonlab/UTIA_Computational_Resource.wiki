@@ -1,5 +1,9 @@
 Welcome to the UTIA Computational Resource wiki! This will serve as an introduction to our two servers - Centaur and Sphinx - and contain guides and documentation on how to install and run programs.
 
+New to this equipment or wondering what this is all about? Start with the [[FAQs]].
+
+We offer computational genomics consulting as well as access to equipment. [Learn more here].
+
 A brief overview of this system can be found in our [orientation slides](https://docs.google.com/presentation/d/1exKbbO2W8mYisBG-3DMbvAZWMk2_ULXD9Org6KGMAsA/edit?usp=sharing); this wiki will go into greater depth on these topics.
 
 Check [this page](UTIA-Computational-Resource-Approval-List) to make sure you have been approved to use our servers.
