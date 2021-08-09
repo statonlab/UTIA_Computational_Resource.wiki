@@ -38,29 +38,29 @@ We welcome all users from UTIA for whatever data intensive research is needed, w
 
 Users are welcome to install software locally (no root access provided), and if that is not possible, we can also provide software installation help to support your specific needs. 
 
-How is this different from ISAAC (formerly the ACF)?
+### How is this different from ISAAC (formerly the ACF)?
 This equipment is designed to be more flexible and easier to use than the high performance cluster managed by OIT. The primary difference is that it will not require use of a job scheduler submission system such as SLURM or Open PBS. This provides direct benefits to our users: no complex scripting requirements or strict job time limits. Users will be able to directly ssh into each server and run jobs from the command line. However, because we are not using a software scheduler, sharing of the equipment will have to be managed through a centralized group (the Staton lab) and communication among users and use of a calendar are essential and will be enforced. 
 
-Further differences include:
-we are not planning to charge for computational usage or storage at this point in time; please note, we are not a long term repository for data storage (more info below)
-this equipment is managed and owned by UTIA, with OIT as a contracted partner for physical housing and systems administration support
 
-Where is it located?
+Further differences include:
+* we are not planning to charge for computational usage or storage at this point in time; please note, we are not a long term repository for data storage (more info below)
+* this equipment is managed and owned by UTIA, with OIT as a contracted partner for physical housing and systems administration support
+
+### Where is it located?
 The equipment is housed in the Kingston Pike Building server room with other UTK computers. The 24/7/365 monitored environment has redundant power, network, cooling and physical security. All access to the equipment will be via ssh, i.e. online only.
 
-How do I start using it?
+### How do I start using it?
 New users are required to attend an approximately 1 hour orientation to learn about the equipment, including how to get access, rules for usage, coordinating usage with others, data storage policies, etc. To sign up, please contact Meg Staton (Associate Professor, EPP, mstaton1@utk.edu) and Matt Huff (Research Associate, EPP, mhuff10@utk.edu). 
 
-Where can I get help?
+### Where can I get help?
 Currently the Staton lab is managing the equipment, led by Meg Staton (Associate Professor, EPP, mstaton1@utk.edu) and Matt Huff (Research Associate, EPP, mhuff10@utk.edu). All inquiries and communications about the equipment should be directed to them. New users are required to attend an orientation, see above.
 
-This semester the Staton lab will be offering office hours, led by Matt Huff, on Mondays at 1:30pm - 3:00pm each week in room PBB 118 (August 24th to November 30th).
+Check the wiki home page for office hours.
 
-Is my data secure on this system? Can I store it there forever?
-No. Our storage system is backed up by RAID only, which means if a hard drive fails, your data will NOT be lost. However, there are NO off site backups, and this equipment is NOT a long term storage solution. We strongly encourage all researchers to transfer raw data and final analysis results to other long term storage solutions, including Google Drive, which currently offers unlimited cloud storage for through your UT system user account. Suggested options and transfer instructions will be covered in orientation and are also well documented in our user guides. We are happy to meet with anyone who needs additional help with this, and OIT also offers other data storage options and recommendations.
+### Is my data secure on this system? Can I store it there forever?
+**No**. Our storage system is backed up by RAID only, which means if a hard drive fails, your data will NOT be lost. However, there are NO off site backups, and this equipment is NOT a long term storage solution. We strongly encourage all researchers to transfer raw data and final analysis results to other long term storage solutions, including Google Drive, which currently offers unlimited cloud storage for through your UT system user account. Suggested options and transfer instructions will be covered in orientation and are also well documented in our user guides. We are happy to meet with anyone who needs additional help with this, and OIT also offers other data storage options and recommendations.
 
-Who is managing the equipment?
-Currently the Staton lab is managing the equipment, led by Meg Staton (Associate Professor, EPP, mstaton1@utk.edu) and Matt Huff (Research Associate, EPP, mhuff10@utk.edu). All inquiries and communications about the equipment should be directed to them. Documentation on using the equipment and the orientation material for new users is in development and currently available at https://github.com/statonlab/UTIA_Computational_Resource/wiki.
-We also have secured support from OIT for basic systems administration, which will require occasional maintenance windows with equipment downtime.
+### Who is managing the equipment?
+Currently the Staton lab is managing the equipment, led by Meg Staton (Associate Professor, EPP, mstaton1@utk.edu) and Matt Huff (Research Associate, EPP, mhuff10@utk.edu). All inquiries and communications about the equipment should be directed to them. We also have secured support from OIT for basic systems administration, which will require occasional maintenance windows with equipment downtime.
 
 
