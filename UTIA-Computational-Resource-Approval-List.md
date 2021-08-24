@@ -56,3 +56,21 @@ Robert de Moya:
 * Orientation Completed?: Y
 * Date of Orientation: 07/29/21
 * Accessed UTIACR Servers?: Y
+
+Dr. Vivek Shrestha:
+* PI: Dr. Neal Stewart
+* Orientation Completed?: Y
+* Date of Orientation: 08/24/21
+* Accessed UTIACR Servers?: N
+
+Dr. Sreekumari Rajeev:
+* PI: N/A
+* Orientation Completed?: Y
+* Date of Orientation: 08/24/21
+* Accessed UTIACR Servers?: N
+
+Dr. Dhani Prakoso:
+* PI: Dr. Sreekumari Rajeev
+* Orientation Completed?: Y
+* Date of Orientation: 08/24/21
+* Accessed UTIACR Servers?: N
