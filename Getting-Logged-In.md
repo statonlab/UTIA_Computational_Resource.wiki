@@ -2,7 +2,14 @@ In this section, we will discuss how to get access to the UTIA Computational Res
 
 # System Administration Notes
 
-1. Dr. Staton will send an OIT help ticket to add you to the `UTIAuser` group. Once you are added your normal UTK username and password will be used to login.
+1. Dr. Staton or Matt will send an OIT help ticket to add you to the `statonutia` group. This recommendation matches the following template:
+
+```
+I need an LDAP admin to add trickman (Tara Rickman) to the POSIX group statonutia so that she can access my research compute server. (Sys admin for server is George Butler).
+Thanks!
+```
+
+Once you are added your normal UTK username and password will be used to login.
 
 2. Now you must set posixAccount attribute and associated metadata on your LDAP entry - this can
 be done by visiting [[https://setuplinux.utk.edu/]]
