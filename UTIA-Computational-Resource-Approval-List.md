@@ -61,16 +61,22 @@ Dr. Vivek Shrestha:
 * PI: Dr. Neal Stewart
 * Orientation Completed?: Y
 * Date of Orientation: 08/24/21
-* Accessed UTIACR Servers?: N
+* Accessed UTIACR Servers?: Y
 
 Dr. Sreekumari Rajeev:
 * PI: N/A
 * Orientation Completed?: Y
 * Date of Orientation: 08/24/21
-* Accessed UTIACR Servers?: N
+* Accessed UTIACR Servers?: Y
 
 Dr. Dhani Prakoso:
 * PI: Dr. Sreekumari Rajeev
 * Orientation Completed?: Y
 * Date of Orientation: 08/24/21
+* Accessed UTIACR Servers?: Y
+
+Casey Read:
+* PI: Dr. Sarah Moorey
+* Orientation Completed?: Y
+* Date of Orientation: 09/07/21
 * Accessed UTIACR Servers?: N
