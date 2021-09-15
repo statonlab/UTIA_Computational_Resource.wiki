@@ -51,7 +51,7 @@ Beant Kapoor:
 * Date of Orientation: 08/02/21
 * Accessed UTIACR Servers?: Y
 
-Robert de Moya:
+Dr. Robert de Moya:
 * PI: Dr. Meg Staton
 * Orientation Completed?: Y
 * Date of Orientation: 07/29/21
@@ -79,4 +79,10 @@ Casey Read:
 * PI: Dr. Sarah Moorey
 * Orientation Completed?: Y
 * Date of Orientation: 09/07/21
+* Accessed UTIACR Servers?: N
+
+Dr. Lav Yadav:
+* PI: Dr. Meg Staton
+* Orientation Completed?: N
+* Date of Orientation: N/A
 * Accessed UTIACR Servers?: N
