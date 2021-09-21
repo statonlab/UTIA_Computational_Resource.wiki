@@ -66,3 +66,19 @@ This is normal. Type in `yes` to move on to the next step. From this point on th
 ## A note on passwords
 
 When you login to one of the servers, it will ask you for your password. As you type in the password, you will notice that no characters appear in the prompt. This, again, is normal; type in your password as normal and press `Enter/Return` when ready. This is for security purposes and protects your password. If successfully typed, you will be given access to the server.
+
+## If you get locked out...
+
+If you provide an incorrect or misspelled group to the `newgrp` command in your `~/.bash_profile` file, you will not be able to access the servers. You don't need to panic - this is something you can fix on your own.
+
+First, to figure out where the error in the `newgrp` command is, run the following command to view the `~/.bash_profile` command:
+
+```
+ssh <user_name>@centaur.ag.utk.edu 'cat ~/.bash_profile'.
+```
+
+An example is that this page used to contain the deprecated group `statonrg` as the group, rather than the correct `statonutia` group name. If this has happened to you, you can use this same idea to replace the incorrect group name with the updated name with the `sed` command:
+
+```
+ssh <user_name>@centaur.ag.utk.edu 'sed -i 's/statonrg/statonutia/g' ~/.bash_profile'.
+```
