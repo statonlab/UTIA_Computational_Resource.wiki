@@ -83,6 +83,6 @@ Casey Read:
 
 Dr. Lav Yadav:
 * PI: Dr. Meg Staton
-* Orientation Completed?: N
-* Date of Orientation: N/A
+* Orientation Completed?: Y
+* Date of Orientation: 09/21/21
 * Accessed UTIACR Servers?: N
