@@ -80,5 +80,5 @@ ssh <user_name>@centaur.ag.utk.edu 'cat ~/.bash_profile'.
 An example is that this page used to contain the deprecated group `statonrg` as the group, rather than the correct `statonutia` group name. If this has happened to you, you can use this same idea to replace the incorrect group name with the updated name with the `sed` command:
 
 ```
-ssh <user_name>@centaur.ag.utk.edu 'sed -i 's/statonrg/statonutia/g' ~/.bash_profile'.
+ssh <user_name>@centaur.ag.utk.edu 'sed -i 's/statonrg/statonutia/g' ~/.bash_profile'
 ```
