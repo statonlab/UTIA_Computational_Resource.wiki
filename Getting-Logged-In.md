@@ -74,7 +74,7 @@ If you provide an incorrect or misspelled group to the `newgrp` command in your 
 First, to figure out where the error in the `newgrp` command is, run the following command to view the `~/.bash_profile` command:
 
 ```
-ssh <user_name>@centaur.ag.utk.edu 'cat ~/.bash_profile'.
+ssh <user_name>@centaur.ag.utk.edu 'cat ~/.bash_profile'
 ```
 
 An example is that this page used to contain the deprecated group `statonrg` as the group, rather than the correct `statonutia` group name. If this has happened to you, you can use this same idea to replace the incorrect group name with the updated name with the `sed` command:
