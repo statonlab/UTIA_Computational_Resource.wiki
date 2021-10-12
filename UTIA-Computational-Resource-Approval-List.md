@@ -85,4 +85,10 @@ Dr. Lav Yadav:
 * PI: Dr. Meg Staton
 * Orientation Completed?: Y
 * Date of Orientation: 09/21/21
+* Accessed UTIACR Servers?: Y
+
+Jennifer Lord:
+* PI: Dr. Agrigola Odoi
+* Orientation Completed?: Y
+* Date of Orientation: 10/12/21
 * Accessed UTIACR Servers?: N
