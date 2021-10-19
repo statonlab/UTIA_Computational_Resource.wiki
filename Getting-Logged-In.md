@@ -14,7 +14,7 @@ Once you are added your normal UTK username and password will be used to login.
 2. Now you must set posixAccount attribute and associated metadata on your LDAP entry - this can
 be done by visiting [[https://setuplinux.utk.edu/]]
 
-3. Once you are able to login, update your `.bash_profile` using either `nano` or `vim` to include:
+3. Once you are able to login, update your `~/.bash_profile` using either `nano` or `vim` to include:
 
 ```
 # .bash_profile
