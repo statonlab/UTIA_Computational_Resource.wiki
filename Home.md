@@ -37,3 +37,5 @@ Check [this page](UTIA-Computational-Resource-Approval-List) to make sure you ha
   * [Spack Modules - How to Find, Install, and Load](Spack-Modules---How-to-Find,-Install,-and-Load)
 
 * [Installed Program Notes](Installed-Program-Notes)
+
+* [Running Nextflow Pipelines](Running-Nextflow-Pipelines)
