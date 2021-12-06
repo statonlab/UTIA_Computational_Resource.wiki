@@ -107,3 +107,17 @@ Jennifer Lord:
 * Date of Orientation: 10/12/21
 * Accessed UTIACR Servers?: N
 * Email: jlord1@vols.utk.edu
+
+Trinity Hamm:
+* PI: Dr. Meg Staton, Dr. Robert Trigiano
+* Orientation Completed?: Y
+* Date of Orientation: 12/06/21
+* Accessed UTIACR Servers?: N
+* Email: thamm1@vols.utk.edu
+
+Ryan Kuster:
+* PI: Dr. Meg Staton
+* Orientation Completed?: Y
+* Date of Orientation: 12/06/21
+* Accessed UTIACR Servers?: N
+* Email: rkuster@utk.edu
