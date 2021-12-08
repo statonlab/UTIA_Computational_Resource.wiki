@@ -112,12 +112,19 @@ Trinity Hamm:
 * PI: Dr. Meg Staton, Dr. Robert Trigiano
 * Orientation Completed?: Y
 * Date of Orientation: 12/06/21
-* Accessed UTIACR Servers?: N
+* Accessed UTIACR Servers?: Y
 * Email: thamm1@vols.utk.edu
 
 Ryan Kuster:
 * PI: Dr. Meg Staton
 * Orientation Completed?: Y
 * Date of Orientation: 12/06/21
-* Accessed UTIACR Servers?: N
+* Accessed UTIACR Servers?: Y
 * Email: rkuster@utk.edu
+
+Dr. Lauren Hudson:
+* PI: Dr. Thomas Denes
+* Orientation Completed?: Y
+* Date of Orientation: 12/08/21
+* Accessed UTIACR Servers?: N
+* Email: lkhudson@utk.edu
