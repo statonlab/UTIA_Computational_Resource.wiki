@@ -12,7 +12,7 @@ Pre-compiled build of the most recent version of Diamond was installed from the 
 
 # FastQC/Multiqc
 
-Load FastQC with Spack by using `spack load fastqc`. Multiqc was installed through `pip`.
+Load FastQC with Spack by using `spack load fastqc@0.11.9%gcc@8.3.1`. Load MultiWC with Spack by using `spack load py-multiqc@1.7%gcc@8.3.1`.
 
 # Skewer
 
@@ -46,7 +46,7 @@ Installed latest release via `git clone`. The executable needs to be created by 
 
 # HTSeq
 
-Installed with `pip install HTSeq`.
+Load HTSeq with Spack by using `spack load py-htseq@0.11.2%gcc@8.3.1`.
 
 # samtools/bcftools/htslib
 
