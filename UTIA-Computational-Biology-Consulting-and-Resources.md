@@ -1,7 +1,7 @@
 Welcome to the UTIA Computational Biology Consulting and Resources wiki! 
 
 # Consulting
-Consulting is offered by [Dr. Meg Staton, Associate Professor (EPP)](https://epp.tennessee.edu/people/directory/dr-meg-staton/) and Matt Huff, M.S. (EPP), research associate in the Staton lab.
+[Consulting](https://epp.tennessee.edu/resources/computational-consulting/) is offered by [Dr. Meg Staton, Associate Professor (EPP)](https://epp.tennessee.edu/people/directory/dr-meg-staton/) and Matt Huff, M.S. (EPP), research associate in the Staton lab.
 
 Matt Huff will have office hours in the spring semester (January 24th-May 10th) on Tuesdays from 1 to 2:30 in PBB 118. We welcome questions about **DNA and RNA data analysis** as well as **Linux, R, and python**. Consulting appointments with Meg Staton (Associate Professor, EPP, mstaton1@utk.edu) and/or Matt (mhuff10@utk.edu) can also be made via email. 
 
@@ -19,12 +19,10 @@ We appreciate feedback on what other topics would be beneficial to students, pos
 * [Fall 2019 - workshop or EPP 531,  Practicing Python with Rosalind](https://github.com/statonlab/introtopython/wiki) 
 * [Summer 2019 - workshop or EPP 531,  Introduction to Python](https://github.com/mestato/PracticingPythonRosalind/wiki)
 
-# The Basics
-This is user and system administration documentation for our two servers - Centaur and Sphinx - and contain guides and documentation on how to install and run programs.
+# Computational Equipment
+This is user and system administration documentation for our two servers - Centaur and Sphinx - and links to guides and documentation on how to install and run programs.
 
 New to this equipment or wondering what this is all about? Start with the [[FAQs]].
-
-We offer computational genomics consulting as well as access to equipment. [Learn more about consulting here](https://epp.tennessee.edu/resources/computational-consulting).
 
 A brief overview of this system can be found in our [orientation slides](https://docs.google.com/presentation/d/1exKbbO2W8mYisBG-3DMbvAZWMk2_ULXD9Org6KGMAsA/edit?usp=sharing); this wiki will go into greater depth on these topics.
 
