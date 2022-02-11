@@ -1,11 +1,13 @@
+# Staton Lab UTIA Computational Biology Consulting and Resources
+
 Welcome to the UTIA Computational Biology Consulting and Resources wiki! 
 
-# Consulting
+## Consulting
 [Consulting](https://epp.tennessee.edu/resources/computational-consulting/) is offered by [Dr. Meg Staton, Associate Professor (EPP)](https://epp.tennessee.edu/people/directory/dr-meg-staton/) and Matt Huff, M.S. (EPP), research associate in the Staton lab.
 
 Matt Huff will have office hours in the spring semester (January 24th-May 10th) on Tuesdays from 1 to 2:30 in PBB 118. We welcome questions about **DNA and RNA data analysis** as well as **Linux, R, and python**. Consulting appointments with Meg Staton (Associate Professor, EPP, mstaton1@utk.edu) and/or Matt (mhuff10@utk.edu) can also be made via email. 
 
-# Workshops
+## Workshops
 We regularly offer workshops on getting started with Linux and RNASeq analysis as well as journal clubs focused on computational biology. Registering to receive course credit is optional; all are welcome.
 
 
@@ -19,7 +21,7 @@ We appreciate feedback on what other topics would be beneficial to students, pos
 * [Fall 2019 - workshop or EPP 531,  Practicing Python with Rosalind](https://github.com/statonlab/introtopython/wiki) 
 * [Summer 2019 - workshop or EPP 531,  Introduction to Python](https://github.com/mestato/PracticingPythonRosalind/wiki)
 
-# Computational Equipment
+## Computational Equipment
 This is user and system administration documentation for our two servers - Centaur and Sphinx - and links to guides and documentation on how to install and run programs.
 
 New to this equipment or wondering what this is all about? Start with the [[FAQs]].
@@ -28,15 +30,15 @@ A brief overview of this system can be found in our [orientation slides](https:/
 
 Check [this page](UTIA-Computational-Resource-Approval-List) to make sure you have been approved to use our servers.
 
-# Table of Contents:
+## Table of Contents:
 
-## 1. Getting Started
+### 1. Getting Started
 
 * [Getting Logged In](Getting-Logged-In)
 
 * [UTIA Computational Resource Servers](UTIA-Computational-Resource-Servers)
 
-## 2. Best Practices
+### 2. Best Practices
 
 * [Calendar - Booking Time for Processes and Server-Usage](Calendar---Booking-Time-for-Processes-and-Server-Usage)
 
@@ -46,7 +48,7 @@ Check [this page](UTIA-Computational-Resource-Approval-List) to make sure you ha
 
 * [Naming Files and Directories](Naming-Files-and-Directories)
 
-## 3. Package Information
+### 3. Package Information
 
 * [Installing New Packages](Installing-New-Packages)
 
