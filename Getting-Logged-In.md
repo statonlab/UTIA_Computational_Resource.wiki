@@ -5,7 +5,7 @@ In this section, we will discuss how to get access to the UTIA Computational Res
 1. Dr. Staton or Matt will send an OIT help ticket to add you to the `statonutia` group. This recommendation matches the following template:
 
 ```
-I need an LDAP admin to add trickman (Tara Rickman) to the POSIX group statonutia so that she can access my research compute server. (Sys admin for server is George Butler).
+I need an LDAP admin to add **userid (Full Name)** to the POSIX group statonutia so that they can access our research compute servers. (Sys admin for server is George Butler).
 Thanks!
 ```
 
