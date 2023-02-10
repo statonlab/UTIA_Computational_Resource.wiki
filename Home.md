@@ -28,7 +28,7 @@ New to this equipment or wondering what this is all about? Start with the [[FAQs
 
 A brief overview of this system can be found in our [orientation slides](https://docs.google.com/presentation/d/1exKbbO2W8mYisBG-3DMbvAZWMk2_ULXD9Org6KGMAsA/edit?usp=sharing); this wiki will go into greater depth on these topics.
 
-Check [this page](UTIA-Computational-Resource-Approval-List) to make sure you have been approved to use our servers.
+Check [this page](https://docs.google.com/spreadsheets/d/1oAzmR4450ycprFHfvqkkwitMKT9G9OIulQuWZ9aweNU/edit?usp=sharing) to make sure you have been approved to use our servers.
 
 ## Table of Contents:
 
