@@ -4,7 +4,7 @@
 
 Rclone is available through Spack, so to activate Rclone in your current session run `spack load rclone`. You will need to rerun this everytime you login to a new session; however, you can edit your `~/.bashrc` to include the command so that it is run everytime you login.
 
-UPDATE 02/15/23 - The Spack version of Rclone is out of date, and you are not able to configure a drive with Google Drives with this version of Rclone. From now on, use a local installation in `/pickett_centaur/software/rclone/` or `/sphinx_local/software/rclone/`. All following commands will remain the same.
+UPDATE 02/15/23 - The Spack version of Rclone is out of date, and you are not able to configure a drive with Google Drives with this version of Rclone. From now on, use a local installation in `/pickett_centaur/software/rclone/` or `/sphinx_local/software/rclone/`. All following commands will remain the same, though you will need to provide the full path to the rclone software.
 
 # 2. Configuring a new remote
 
