@@ -30,6 +30,8 @@ A brief overview of this system can be found in our [orientation slides](https:/
 
 Check [this page](https://docs.google.com/spreadsheets/d/1oAzmR4450ycprFHfvqkkwitMKT9G9OIulQuWZ9aweNU/edit?usp=sharing) to make sure you have been approved to use our servers.
 
+[Calendar to book time](https://calendar.google.com/calendar/u/0?cid=M2FuNmIzZTZkc2VnYnF0MnBkZXUzaDdnYjRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
+
 ## Table of Contents:
 
 ### 1. Getting Started
