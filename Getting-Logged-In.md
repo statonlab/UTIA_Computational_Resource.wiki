@@ -35,7 +35,7 @@ exec newgrp statonutia
 
 # How to Login
 
-First, install and activate UTK's VPN Software Pulse Secure, found at [[https://help.utk.edu/kb/index.php?func=show&e=2712]]. You will be unable to login to either server without an active VPN.
+First, install and activate UTK's VPN Software Pulse Secure, found at [[https://utk.teamdynamix.com/TDClient/2277/OIT-Portal/KB/ArticleDet?ID=123517]]. If you are off-campus, you will be unable to login to either server without an active VPN. The VPN is not needed if you are on-campus.
 
 Now open a terminal window and run one of the following, based on which server you plan to login to:
 
