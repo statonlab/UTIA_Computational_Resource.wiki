@@ -3,9 +3,9 @@
 Welcome to the UTIA Computational Biology Consulting and Resources wiki! 
 
 ## Consulting
-[Consulting](https://epp.tennessee.edu/resources/computational-consulting/) is offered by [Dr. Meg Staton, Associate Professor (EPP)](https://epp.tennessee.edu/people/directory/dr-meg-staton/) and Matt Huff, M.S. (EPP), research associate in the Staton lab.
+[Consulting](https://epp.tennessee.edu/resources/computational-consulting/) is offered by [Dr. Meg Staton, Associate Professor (EPP)](https://epp.tennessee.edu/people/directory/dr-meg-staton/) and Ryan Kuster, bioinformatics consultant.
 
-Matt Huff will have office hours in the spring semester (January 24th-May 10th) on Tuesdays from 1 to 2:30 in PBB 118. We welcome questions about **DNA and RNA data analysis** as well as **Linux, R, and python**. Consulting appointments with Meg Staton (Associate Professor, EPP, mstaton1@utk.edu) and/or Matt (mhuff10@utk.edu) can also be made via email. 
+We welcome questions about **DNA and RNA data analysis** as well as **Linux, R, and python**. Consulting appointments with Meg Staton (Associate Professor, EPP, mstaton1@utk.edu) and/or Ryan (rkuster@utk.edu) can also be made via email. 
 
 ## Workshops
 We regularly offer workshops on getting started with Linux and RNASeq analysis as well as journal clubs focused on computational biology. Registering to receive course credit is optional; all are welcome.
