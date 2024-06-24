@@ -14,7 +14,7 @@ We regularly offer workshops on getting started with Linux and RNASeq analysis a
 We appreciate feedback on what other topics would be beneficial to students, postdocs, and faculty.
 
 
-* [January 2022 - RNASeq analysis](https://github.com/statonlab/EPP_575_RNASeq_Workshop/wiki) - All course materials are available including recordings of sessions. If you would like to be added to the servers and follow along at your own pace, please contact Matt (mhuff10@utk.edu).
+* [January 2022 - RNASeq analysis](https://github.com/statonlab/EPP_575_RNASeq_Workshop/wiki) - All course materials are available including recordings of sessions. If you would like to be added to the servers and follow along at your own pace, please contact Ryan (rkuster@utk.edu).
 * Fall 2021, EPP 604: Journal Club Topic: Genome Evolution. 
 * Spring 2020, EPP 604: Journal Club Topic: RNA Sequencing. 
 * [Fall 2020 - EPP622 Bioinformatic Applications](https://github.com/mestato/EPP622_2020/wiki) - Full semester course, 3 credit hours, covering intro to Linux, intro to python, DNA sequence analysis for variants, RNASeq analysis for differential gene expression. All course materials are available including recordings of sessions. If you would like to be added to the servers and follow along at your own pace, please contact Meg (mstaton1@utk.edu). *To be offered Fall 2022*
