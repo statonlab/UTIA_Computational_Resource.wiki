@@ -50,6 +50,8 @@ Check [this page](https://docs.google.com/spreadsheets/d/1oAzmR4450ycprFHfvqkkwi
 
 * [Naming Files and Directories](Naming-Files-and-Directories)
 
+* [[UTIA-CR Data Usage]]
+
 ### 3. Package Information
 
 * [Installing New Packages](Installing-New-Packages)
