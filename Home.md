@@ -50,7 +50,7 @@ Check [this page](https://docs.google.com/spreadsheets/d/1oAzmR4450ycprFHfvqkkwi
 
 * [Naming Files and Directories](Naming-Files-and-Directories)
 
-* [[UTIA-CR Data Usage]]
+* [UTIA-CR Data Usage](https://github.com/statonlab/StatonLabDocs/wiki/UTIA%E2%80%90CR-Data-Usage)
 
 ### 3. Package Information
 
