@@ -68,7 +68,9 @@ When you login to one of the servers, it will ask you for your password. As you 
 
 ## If you need to collaborate using groups
 
-It is possible to modify the end of your `.bash_profile` to include the following lines (using a group you are definitely in such as 'statonrg' or 'statonutia'):
+In many collaborative efforts, it helps to have a common group id that users can use to share data, usually by modifying group settings with `chown` and `chmod`.
+
+To associate your userid with a particular group upon login, it is possible to modify the end of your `.bash_profile` to include the following lines (using a group you are definitely in such as 'statonrg' or 'statonutia'):
 
 ```
 exec newgrp <your group goes here>
