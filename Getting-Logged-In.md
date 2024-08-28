@@ -66,7 +66,13 @@ This is normal. Type in `yes` to move on to the next step. From this point on th
 
 When you login to one of the servers, it will ask you for your password. As you type in the password, you will notice that no characters appear in the prompt. This, again, is normal; type in your password as normal and press `Enter/Return` when ready. This is for security purposes and protects your password. If successfully typed, you will be given access to the server.
 
-## If you get locked out...
+## If you need to collaborate using groups
+
+It is possible to modify the end of your `.bash_profile` to include the following lines (using a group you are definitely in such as 'statonrg' or 'statonutia'):
+
+```
+exec newgrp <your group goes here>
+```
 
 If you provide an incorrect or misspelled group to the `newgrp` command in your `~/.bash_profile` file, you will not be able to access the servers. You don't need to panic - this is something you can fix on your own.
 
