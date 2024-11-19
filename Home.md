@@ -13,6 +13,7 @@ We regularly offer workshops on getting started with Linux and RNASeq analysis a
 
 We appreciate feedback on what other topics would be beneficial to students, postdocs, and faculty.
 
+* [Fall 2024 - EPP 622 Bioinformatics Applications](https://github.com/mestato/EPP622_2024/wiki)
 * [January 2024 - Nextflow and Containers Workshop](https://github.com/ryandkuster/NF_workshop/wiki) - 3 day workshop covering the basics of using NextFlow and containers (Docker/Apptainer).
 * [August 2023 - RNA-Seq Workshop](https://github.com/statonlab/RNA_workshop) - 5 day workshop covering RNA-Seq essentials, builds directly off of the Command Line Workshop.
 * [August 2023 - Command Line Workshop](https://github.com/statonlab/CLI_workshop) - 2 day workshop for absolute beginners to command line.
