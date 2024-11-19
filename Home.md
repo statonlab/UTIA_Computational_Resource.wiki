@@ -3,26 +3,10 @@
 Welcome to the UTIA Computational Biology Consulting and Resources wiki! 
 
 ## Consulting
-[Consulting](https://epp.tennessee.edu/resources/computational-consulting/) is offered by [Dr. Meg Staton, Associate Professor (EPP)](https://epp.tennessee.edu/people/directory/dr-meg-staton/) and Ryan Kuster, bioinformatics consultant.
+[Consulting](https://bioinfo.utk.edu) is offered by [Dr. Meg Staton, Associate Professor (EPP)](https://epp.tennessee.edu/people/directory/dr-meg-staton/) and Ryan Kuster, bioinformatics consultant.
 
 We welcome questions about **DNA and RNA data analysis** as well as **Linux, R, and python**. Consulting appointments with Meg Staton (Associate Professor, EPP, mstaton1@utk.edu) and/or Ryan (rkuster@utk.edu) can also be made via email. 
 
-## Workshops
-We regularly offer workshops on getting started with Linux and RNASeq analysis as well as journal clubs focused on computational biology. Registering to receive course credit is optional; all are welcome.
-
-
-We appreciate feedback on what other topics would be beneficial to students, postdocs, and faculty.
-
-* [Fall 2024 - EPP 622 Bioinformatics Applications](https://github.com/mestato/EPP622_2024/wiki)
-* [January 2024 - Nextflow and Containers Workshop](https://github.com/ryandkuster/NF_workshop/wiki) - 3 day workshop covering the basics of using NextFlow and containers (Docker/Apptainer).
-* [August 2023 - RNA-Seq Workshop](https://github.com/statonlab/RNA_workshop) - 5 day workshop covering RNA-Seq essentials, builds directly off of the Command Line Workshop.
-* [August 2023 - Command Line Workshop](https://github.com/statonlab/CLI_workshop) - 2 day workshop for absolute beginners to command line.
-* [January 2022 - RNASeq analysis](https://github.com/statonlab/EPP_575_RNASeq_Workshop/wiki) - All course materials are available including recordings of sessions. If you would like to be added to the servers and follow along at your own pace, please contact Ryan (rkuster@utk.edu).
-* Fall 2021, EPP 604: Journal Club Topic: Genome Evolution. 
-* Spring 2020, EPP 604: Journal Club Topic: RNA Sequencing. 
-* [Fall 2020 - EPP622 Bioinformatic Applications](https://github.com/mestato/EPP622_2020/wiki) - Full semester course, 3 credit hours, covering intro to Linux, intro to python, DNA sequence analysis for variants, RNASeq analysis for differential gene expression. All course materials are available including recordings of sessions. If you would like to be added to the servers and follow along at your own pace, please contact Meg (mstaton1@utk.edu). *To be offered Fall 2022*
-* [Fall 2019 - workshop or EPP 531,  Practicing Python with Rosalind](https://github.com/statonlab/introtopython/wiki) 
-* [Summer 2019 - workshop or EPP 531,  Introduction to Python](https://github.com/mestato/PracticingPythonRosalind/wiki)
 
 ## Computational Equipment
 This is user and system administration documentation for our two servers - Centaur and Sphinx - and links to guides and documentation on how to install and run programs.
@@ -66,3 +50,21 @@ Check [this page](https://docs.google.com/spreadsheets/d/1oAzmR4450ycprFHfvqkkwi
 * [Installed Program Notes](Installed-Program-Notes)
 
 * [Running Nextflow Pipelines](Running-Nextflow-Pipelines)
+
+## Workshops
+We regularly offer workshops on getting started with Linux and RNASeq analysis as well as journal clubs focused on computational biology. Registering to receive course credit is optional; all are welcome.
+
+
+We appreciate feedback on what other topics would be beneficial to students, postdocs, and faculty.
+
+* [Fall 2024 - EPP 622 Bioinformatics Applications](https://github.com/mestato/EPP622_2024/wiki)
+* [January 2024 - Nextflow and Containers Workshop](https://github.com/ryandkuster/NF_workshop/wiki) - 3 day workshop covering the basics of using NextFlow and containers (Docker/Apptainer).
+* [August 2023 - RNA-Seq Workshop](https://github.com/statonlab/RNA_workshop) - 5 day workshop covering RNA-Seq essentials, builds directly off of the Command Line Workshop.
+* [August 2023 - Command Line Workshop](https://github.com/statonlab/CLI_workshop) - 2 day workshop for absolute beginners to command line.
+* [January 2022 - RNASeq analysis](https://github.com/statonlab/EPP_575_RNASeq_Workshop/wiki) - All course materials are available including recordings of sessions. If you would like to be added to the servers and follow along at your own pace, please contact Ryan (rkuster@utk.edu).
+* Fall 2021, EPP 604: Journal Club Topic: Genome Evolution. 
+* Spring 2020, EPP 604: Journal Club Topic: RNA Sequencing. 
+* [Fall 2020 - EPP622 Bioinformatic Applications](https://github.com/mestato/EPP622_2020/wiki) - Full semester course, 3 credit hours, covering intro to Linux, intro to python, DNA sequence analysis for variants, RNASeq analysis for differential gene expression. All course materials are available including recordings of sessions. If you would like to be added to the servers and follow along at your own pace, please contact Meg (mstaton1@utk.edu). *To be offered Fall 2022*
+* [Fall 2019 - workshop or EPP 531,  Practicing Python with Rosalind](https://github.com/statonlab/introtopython/wiki) 
+* [Summer 2019 - workshop or EPP 531,  Introduction to Python](https://github.com/mestato/PracticingPythonRosalind/wiki)
+
