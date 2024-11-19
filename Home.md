@@ -14,6 +14,8 @@ We regularly offer workshops on getting started with Linux and RNASeq analysis a
 We appreciate feedback on what other topics would be beneficial to students, postdocs, and faculty.
 
 * [January 2024 - Nextflow and Containers Workshop](https://github.com/ryandkuster/NF_workshop/wiki) - 3 day workshop covering the basics of using NextFlow and containers (Docker/Apptainer).
+* [August 2023 - RNA-Seq Workshop](https://github.com/statonlab/RNA_workshop) - 5 day workshop covering RNA-Seq essentials, builds directly off of the Command Line Workshop.
+* [August 2023 - Command Line Workshop](https://github.com/statonlab/CLI_workshop) - 2 day workshop for absolute beginners to command line.
 * [January 2022 - RNASeq analysis](https://github.com/statonlab/EPP_575_RNASeq_Workshop/wiki) - All course materials are available including recordings of sessions. If you would like to be added to the servers and follow along at your own pace, please contact Ryan (rkuster@utk.edu).
 * Fall 2021, EPP 604: Journal Club Topic: Genome Evolution. 
 * Spring 2020, EPP 604: Journal Club Topic: RNA Sequencing. 
