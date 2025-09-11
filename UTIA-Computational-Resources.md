@@ -2,11 +2,6 @@
 
 Welcome to the UTIA Computational Biology Consulting and Resources wiki! 
 
-## Bioinformatics Assistance
-[Bioinformatics Assistance](https://bioinfo.utk.edu) is offered by [Dr. Meg Staton, Associate Professor (EPP)](https://epp.tennessee.edu/people/directory/dr-meg-staton/) and Ryan Kuster, computational genomics analyst.
-
-We welcome questions about **DNA and RNA data analysis** as well as **Linux, R, and python**. Appointments with Meg Staton (Associate Professor, EPP, mstaton1@utk.edu) and/or Ryan (rkuster@utk.edu) can also be made via email. 
-
 
 ## Computational Equipment
 This is user and system administration documentation for our two servers - Centaur and Sphinx - and links to guides and documentation on how to install and run programs.
@@ -50,6 +45,13 @@ Check [this page](https://docs.google.com/spreadsheets/d/1oAzmR4450ycprFHfvqkkwi
 * [Installed Program Notes](Installed-Program-Notes)
 
 * [Running Nextflow Pipelines](Running-Nextflow-Pipelines)
+
+
+## Bioinformatics Assistance
+[Bioinformatics Assistance](https://bioinfo.utk.edu) is offered by [Dr. Meg Staton, Associate Professor (EPP)](https://epp.tennessee.edu/people/directory/dr-meg-staton/) and Ryan Kuster, computational genomics analyst.
+
+We welcome questions about **DNA and RNA data analysis** as well as **Linux, R, and python**. Appointments with Meg Staton (Associate Professor, EPP, mstaton1@utk.edu) and/or Ryan (rkuster@utk.edu) can also be made via email. 
+
 
 ## Workshops
 We regularly offer workshops on getting started with Linux and RNASeq analysis as well as journal clubs focused on computational biology. Registering to receive course credit is optional; all are welcome.
