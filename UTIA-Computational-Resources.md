@@ -4,7 +4,8 @@ Welcome to the UTIA Computational Biology Consulting and Resources wiki!
 
 
 ## Computational Equipment
-This is user and system administration documentation for our two servers - Centaur and Sphinx - and links to guides and documentation on how to install and run programs.
+
+This is user and system administration documentation for our university servers and links to guides and documentation on how to install and run programs.
 
 New to this equipment or wondering what this is all about? Start with the [[FAQs]].
 
