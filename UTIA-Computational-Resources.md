@@ -1,3 +1,78 @@
+This wiki will help orient new users to accessing and using the UTK HPSC ISAAC-NG system.
+
+## Other related wikis
+
+- [[UT‐StorR Wiki]]
+- [[ISAAC Globus Collections]]
+- [[ISAAC: Helpful Tips]]
+
+## Getting started
+
+1. [Request an account](https://portal.acf.utk.edu/user_requests/new_user/welcome/)
+2. Go to the [Submit a HPSC Request](https://utk.teamdynamix.com/TDClient/2277/OIT-Portal/Requests/ServiceDet?ID=45020&_gl=1*2w3neb*_ga*MjUyNjc4NzIyLjE3MjEyMjc2NjE.*_ga_275S8CRNYW*MTcyMjUzMTMyOS40MC4xLjE3MjI1MzE1MTIuMC4wLjA.) link and ask for a new project (this may only be performed by PIs). By default this will produce a 1TB directory in addition to the designated home and scratch directories. If more space is required consider submitting additional help tickets.
+3. Request access to the following partitions:
+  - **condo-ut-genomics** (QOS: **genomics**)
+  - **condo-utia** (QOS: **condo**)
+
+### Fresh installation of miniconda3 to scratch directory
+
+If you're comfortable re-installing miniconda3 from scratch into your scratch directory, here is a way:
+
+First, make sure your SCRATCHDIR variable is set to the new isaac24 location
+
+```bash
+
+# add to your ~/.bashrc
+export SCRATCHDIR="/lustre/isaac24/scratch/<you username goes here>"
+```
+
+If you have any previous conda init lines in your `~/.bashrc`, remove them. They look like the following:
+
+```
+# >>> conda initialize >>>
+# !! Contents within this block are managed by 'conda init' !!
+__conda_setup="$('/lustre/isaac24/scratch/rkuster/miniconda3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
+if [ $? -eq 0 ]; then
+    eval "$__conda_setup"
+else
+    if [ -f "/lustre/isaac24/scratch/rkuster/miniconda3/etc/profile.d/conda.sh" ]; then
+        . "/lustre/isaac24/scratch/rkuster/miniconda3/etc/profile.d/conda.sh"
+    else
+        export PATH="/lustre/isaac24/scratch/rkuster/miniconda3/bin:$PATH"
+    fi
+fi
+unset __conda_setup
+# <<< conda initialize <<<
+```
+
+Now install miniconda fresh.
+
+```bash
+mkdir -p $SCRATCHDIR/miniconda3
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -O $SCRATCHDIR/miniconda3/miniconda.sh
+bash $SCRATCHDIR/miniconda3/miniconda.sh -b -u -p $SCRATCHDIR/miniconda3
+rm $SCRATCHDIR/miniconda3/miniconda.sh
+source $SCRATCHDIR/miniconda3/bin/activate
+conda config --add channels defaults
+conda config --add channels bioconda
+conda config --add channels conda-forge
+$SCRATCHDIR/miniconda3/bin/conda init
+source .bashrc
+```
+
+If you want base when you log in, run the following:
+
+```bash
+conda config --set auto_activate_base true
+source .bashrc
+```
+
+
+
+
+
+---
+
 # Staton Lab UTIA Computational Biology Consulting and Resources
 
 Welcome to the UTIA Computational Biology Consulting and Resources wiki! 
