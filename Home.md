@@ -45,8 +45,6 @@ Check [this page](https://docs.google.com/spreadsheets/d/1oAzmR4450ycprFHfvqkkwi
 
   * [Installing Conda, Setting Up Environments, and Installing Packages](Installing-Conda,-Setting-Up-Environments,-and-Installing-Packages)
 
-  * [Spack Modules - How to Find, Install, and Load](Spack-Modules---How-to-Find,-Install,-and-Load)
-
 * [Installed Program Notes](Installed-Program-Notes)
 
 * [Running Nextflow Pipelines](Running-Nextflow-Pipelines)
