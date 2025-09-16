@@ -3,7 +3,7 @@
 Welcome to the UTIA Computational Biology Consulting and Resources wiki! 
 
 ## Consulting
-[Bioinformatics research support](https://bioinfo.utk.edu) is offered by [Dr. Meg Staton, Associate Professor (EPP)](https://epp.tennessee.edu/people/directory/dr-meg-staton/) and Ryan Kuster, Computational Genomics Analyst.
+[Bioinformatics research support](https://bioinfo.utk.edu) is offered by [Dr. Meg Staton, Associate Professor (EPP)](https://utia.tennessee.edu/person/?id=10545) and Ryan Kuster, Computational Genomics Analyst.
 
 We welcome questions about **DNA and RNA data analysis** as well as **Linux, R, and python**. Consulting appointments with Meg Staton (Associate Professor, EPP, mstaton1@utk.edu) and/or Ryan (rkuster@utk.edu) can also be made via email. 
 
