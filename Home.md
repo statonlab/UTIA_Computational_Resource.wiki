@@ -27,9 +27,7 @@ Check [this page](https://docs.google.com/spreadsheets/d/1oAzmR4450ycprFHfvqkkwi
 * Go to the [Submit a HPSC Request](https://utk.teamdynamix.com/TDClient/2277/OIT-Portal/Requests/ServiceDet?ID=45020&_gl=1*2w3neb*_ga*MjUyNjc4NzIyLjE3MjEyMjc2NjE.*_ga_275S8CRNYW*MTcyMjUzMTMyOS40MC4xLjE3MjI1MzE1MTIuMC4wLjA.) link and ask for a new project (this may only be performed by PIs). By default this will produce a 1TB directory in addition to the designated home and scratch directories. If more space is required consider submitting additional help tickets.
 * Complete orientation
 * [Set up the UTK VPN (Ivanti)](https://utk.teamdynamix.com/TDClient/2277/OIT-Portal/KB/ArticleDet?ID=122938)
-* Request access to the following partitions:
-  *condo-ut-genomics** (QOS: **genomics**)
-  *condo-utia** (QOS: **condo**)
+
 * Other helpful links:
   * [Getting Logged In](Getting-Logged-In)
   * [UTIA Computational Resource Servers](UTIA-Computational-Resource-Servers)
