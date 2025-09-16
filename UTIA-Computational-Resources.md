@@ -6,13 +6,7 @@ This wiki will help orient new users to accessing and using the UTK HPSC ISAAC-N
 - [[ISAAC Globus Collections]]
 - [[ISAAC: Helpful Tips]]
 
-## Getting started
 
-1. [Request an account](https://portal.acf.utk.edu/user_requests/new_user/welcome/)
-2. Go to the [Submit a HPSC Request](https://utk.teamdynamix.com/TDClient/2277/OIT-Portal/Requests/ServiceDet?ID=45020&_gl=1*2w3neb*_ga*MjUyNjc4NzIyLjE3MjEyMjc2NjE.*_ga_275S8CRNYW*MTcyMjUzMTMyOS40MC4xLjE3MjI1MzE1MTIuMC4wLjA.) link and ask for a new project (this may only be performed by PIs). By default this will produce a 1TB directory in addition to the designated home and scratch directories. If more space is required consider submitting additional help tickets.
-3. Request access to the following partitions:
-  - **condo-ut-genomics** (QOS: **genomics**)
-  - **condo-utia** (QOS: **condo**)
 
 ### Fresh installation of miniconda3 to scratch directory
 
@@ -71,9 +65,14 @@ source .bashrc
 
 
 
+
+
+
+
+
 ---
 
-# Staton Lab UTIA Computational Biology Consulting and Resources
+# Staton Lab and UTIA Computational Biology Consulting and Resources
 
 Welcome to the UTIA Computational Biology Consulting and Resources wiki! 
 
@@ -92,7 +91,13 @@ Check [this page](https://docs.google.com/spreadsheets/d/1oAzmR4450ycprFHfvqkkwi
 
 ## Table of Contents:
 
-### 1. Getting Started
+## Getting started
+
+1. [Request an account](https://portal.acf.utk.edu/user_requests/new_user/welcome/)
+2. Go to the [Submit a HPSC Request](https://utk.teamdynamix.com/TDClient/2277/OIT-Portal/Requests/ServiceDet?ID=45020&_gl=1*2w3neb*_ga*MjUyNjc4NzIyLjE3MjEyMjc2NjE.*_ga_275S8CRNYW*MTcyMjUzMTMyOS40MC4xLjE3MjI1MzE1MTIuMC4wLjA.) link and ask for a new project (this may only be performed by PIs). By default this will produce a 1TB directory in addition to the designated home and scratch directories. If more space is required consider submitting additional help tickets.
+3. Request access to the following partitions:
+  - **condo-ut-genomics** (QOS: **genomics**)
+  - **condo-utia** (QOS: **condo**)
 
 * [Getting Logged In](Getting-Logged-In)
 
